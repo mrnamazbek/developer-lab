@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-30",
-  "generated_at": "2026-12-13T01:10:24.945121+00:00",
+  "as_of": "2026-12-07",
+  "generated_at": "2026-12-14T00:53:52.634676+00:00",
   "status": "ok",
   "methodology": "Weekly attention proxy based on English Wikipedia pageviews for each AI product article. This is not unique active users or model DAU.",
   "source": {
@@ -16,10 +16,6 @@
       "article": "ChatGPT",
       "color": "#63e6e2",
       "points": [
-        {
-          "week": "2026-09-14",
-          "views": 511024
-        },
         {
           "week": "2026-09-21",
           "views": 492050
@@ -63,6 +59,10 @@
         {
           "week": "2026-11-30",
           "views": 328748
+        },
+        {
+          "week": "2026-12-07",
+          "views": 215857
         }
       ]
     },
@@ -72,10 +72,6 @@
       "article": "Claude_(AI)",
       "color": "#60a5fa",
       "points": [
-        {
-          "week": "2026-09-14",
-          "views": 37099
-        },
         {
           "week": "2026-09-21",
           "views": 32361
@@ -119,6 +115,10 @@
         {
           "week": "2026-11-30",
           "views": 42196
+        },
+        {
+          "week": "2026-12-07",
+          "views": 37197
         }
       ]
     },
@@ -128,10 +128,6 @@
       "article": "Gemini_(chatbot)",
       "color": "#b79aff",
       "points": [
-        {
-          "week": "2026-09-14",
-          "views": 1041
-        },
         {
           "week": "2026-09-21",
           "views": 1027
@@ -175,6 +171,10 @@
         {
           "week": "2026-11-30",
           "views": 887
+        },
+        {
+          "week": "2026-12-07",
+          "views": 807
         }
       ]
     },
@@ -184,10 +184,6 @@
       "article": "Microsoft_Copilot",
       "color": "#9ce7b2",
       "points": [
-        {
-          "week": "2026-09-14",
-          "views": 8820
-        },
         {
           "week": "2026-09-21",
           "views": 7961
@@ -231,6 +227,10 @@
         {
           "week": "2026-11-30",
           "views": 5899
+        },
+        {
+          "week": "2026-12-07",
+          "views": 4662
         }
       ]
     },
@@ -240,10 +240,6 @@
       "article": "Perplexity_AI",
       "color": "#ffd17a",
       "points": [
-        {
-          "week": "2026-09-14",
-          "views": 16321
-        },
         {
           "week": "2026-09-21",
           "views": 16141
@@ -287,6 +283,10 @@
         {
           "week": "2026-11-30",
           "views": 11681
+        },
+        {
+          "week": "2026-12-07",
+          "views": 9944
         }
       ]
     },
@@ -296,10 +296,6 @@
       "article": "DeepSeek",
       "color": "#f472b6",
       "points": [
-        {
-          "week": "2026-09-14",
-          "views": 22195
-        },
         {
           "week": "2026-09-21",
           "views": 19599
@@ -343,6 +339,10 @@
         {
           "week": "2026-11-30",
           "views": 15543
+        },
+        {
+          "week": "2026-12-07",
+          "views": 13136
         }
       ]
     }
@@ -351,32 +351,32 @@
     {
       "id": "chatgpt",
       "label": "ChatGPT",
-      "views": 328748
+      "views": 215857
     },
     {
       "id": "claude",
       "label": "Claude",
-      "views": 42196
+      "views": 37197
     },
     {
       "id": "deepseek",
       "label": "DeepSeek",
-      "views": 15543
+      "views": 13136
     },
     {
       "id": "perplexity",
       "label": "Perplexity",
-      "views": 11681
+      "views": 9944
     },
     {
       "id": "copilot",
       "label": "Copilot",
-      "views": 5899
+      "views": 4662
     },
     {
       "id": "gemini",
       "label": "Gemini",
-      "views": 887
+      "views": 807
     }
   ],
   "errors": []
