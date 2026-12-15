@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-07",
-  "generated_at": "2026-12-14T00:53:52.634676+00:00",
+  "generated_at": "2026-12-15T06:38:07.981531+00:00",
   "status": "ok",
   "methodology": "Weekly attention proxy based on English Wikipedia pageviews for each AI product article. This is not unique active users or model DAU.",
   "source": {
@@ -62,7 +62,7 @@
         },
         {
           "week": "2026-12-07",
-          "views": 215857
+          "views": 243584
         }
       ]
     },
@@ -118,7 +118,7 @@
         },
         {
           "week": "2026-12-07",
-          "views": 37197
+          "views": 42141
         }
       ]
     },
@@ -174,7 +174,7 @@
         },
         {
           "week": "2026-12-07",
-          "views": 807
+          "views": 910
         }
       ]
     },
@@ -230,7 +230,7 @@
         },
         {
           "week": "2026-12-07",
-          "views": 4662
+          "views": 5264
         }
       ]
     },
@@ -286,7 +286,7 @@
         },
         {
           "week": "2026-12-07",
-          "views": 9944
+          "views": 11277
         }
       ]
     },
@@ -342,7 +342,7 @@
         },
         {
           "week": "2026-12-07",
-          "views": 13136
+          "views": 14857
         }
       ]
     }
@@ -351,32 +351,32 @@
     {
       "id": "chatgpt",
       "label": "ChatGPT",
-      "views": 215857
+      "views": 243584
     },
     {
       "id": "claude",
       "label": "Claude",
-      "views": 37197
+      "views": 42141
     },
     {
       "id": "deepseek",
       "label": "DeepSeek",
-      "views": 13136
+      "views": 14857
     },
     {
       "id": "perplexity",
       "label": "Perplexity",
-      "views": 9944
+      "views": 11277
     },
     {
       "id": "copilot",
       "label": "Copilot",
-      "views": 4662
+      "views": 5264
     },
     {
       "id": "gemini",
       "label": "Gemini",
-      "views": 807
+      "views": 910
     }
   ],
   "errors": []
