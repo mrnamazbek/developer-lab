@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-07",
-  "generated_at": "2026-12-17T15:48:47.683817+00:00",
+  "generated_at": "2026-12-18T15:45:38.868222+00:00",
   "status": "ok",
   "methodology": "Weekly attention proxy based on English Wikipedia pageviews for each AI product article. This is not unique active users or model DAU.",
   "source": {
